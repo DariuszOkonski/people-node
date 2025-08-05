@@ -1,0 +1,162 @@
+[
+  {
+    "gender": "Female",
+    "firstName": "Sarah",
+    "lastName": "Garcia",
+    "age": 27,
+    "email": "sarah.garcia@gmail.com",
+    "phone": "885-627-637"
+  },
+  {
+    "gender": "Male",
+    "firstName": "Matthew",
+    "lastName": "Miller",
+    "age": 46,
+    "email": "matthew.miller@gmail.com",
+    "phone": "522-756-241"
+  },
+  {
+    "gender": "Male",
+    "firstName": "Robert",
+    "lastName": "Smith",
+    "age": 75,
+    "email": "robert.smith@gmail.com",
+    "phone": "638-472-196"
+  },
+  {
+    "gender": "Male",
+    "firstName": "Michael",
+    "lastName": "Brown",
+    "age": 57,
+    "email": "michael.brown@gmail.com",
+    "phone": "975-513-581"
+  },
+  {
+    "gender": "Female",
+    "firstName": "Ruth",
+    "lastName": "Davis",
+    "age": 27,
+    "email": "ruth.davis@gmail.com",
+    "phone": "399-921-731"
+  },
+  {
+    "gender": "Female",
+    "firstName": "Barbara",
+    "lastName": "Taylor",
+    "age": 59,
+    "email": "barbara.taylor@gmail.com",
+    "phone": "658-170-245"
+  },
+  {
+    "gender": "Male",
+    "firstName": "Paul",
+    "lastName": "Anderson",
+    "age": 65,
+    "email": "paul.anderson@gmail.com",
+    "phone": "209-124-133"
+  },
+  {
+    "gender": "Female",
+    "firstName": "Donna",
+    "lastName": "Williams",
+    "age": 31,
+    "email": "donna.williams@gmail.com",
+    "phone": "366-180-625"
+  },
+  {
+    "gender": "Female",
+    "firstName": "Elizabeth",
+    "lastName": "Lopez",
+    "age": 74,
+    "email": "elizabeth.lopez@gmail.com",
+    "phone": "385-509-871"
+  },
+  {
+    "gender": "Female",
+    "firstName": "Jennifer",
+    "lastName": "Thomas",
+    "age": 50,
+    "email": "jennifer.thomas@gmail.com",
+    "phone": "903-285-919"
+  },
+  {
+    "gender": "Female",
+    "firstName": "Helen",
+    "lastName": "Moore",
+    "age": 56,
+    "email": "helen.moore@gmail.com",
+    "phone": "807-488-138"
+  },
+  {
+    "gender": "Male",
+    "firstName": "Matthew",
+    "lastName": "Brown",
+    "age": 20,
+    "email": "matthew.brown@gmail.com",
+    "phone": "820-983-271"
+  },
+  {
+    "gender": "Male",
+    "firstName": "Joshua",
+    "lastName": "Williams",
+    "age": 32,
+    "email": "joshua.williams@gmail.com",
+    "phone": "762-858-573"
+  },
+  {
+    "gender": "Female",
+    "firstName": "Elizabeth",
+    "lastName": "Martinez",
+    "age": 36,
+    "email": "elizabeth.martinez@gmail.com",
+    "phone": "759-668-764"
+  },
+  {
+    "gender": "Female",
+    "firstName": "Karen",
+    "lastName": "Rodriguez",
+    "age": 77,
+    "email": "karen.rodriguez@gmail.com",
+    "phone": "740-915-385"
+  },
+  {
+    "gender": "Female",
+    "firstName": "Betty",
+    "lastName": "Martin",
+    "age": 58,
+    "email": "betty.martin@gmail.com",
+    "phone": "946-214-262"
+  },
+  {
+    "gender": "Female",
+    "firstName": "Lisa",
+    "lastName": "Anderson",
+    "age": 67,
+    "email": "lisa.anderson@gmail.com",
+    "phone": "381-194-690"
+  },
+  {
+    "gender": "Male",
+    "firstName": "Charles",
+    "lastName": "Wilson",
+    "age": 30,
+    "email": "charles.wilson@gmail.com",
+    "phone": "866-956-145"
+  },
+  {
+    "gender": "Female",
+    "firstName": "Sandra",
+    "lastName": "Martinez",
+    "age": 69,
+    "email": "sandra.martinez@gmail.com",
+    "phone": "928-671-962"
+  },
+  {
+    "gender": "Female",
+    "firstName": "Nancy",
+    "lastName": "Martinez",
+    "age": 33,
+    "email": "nancy.martinez@gmail.com",
+    "phone": "953-665-520"
+  }
+]
